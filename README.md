@@ -10,4 +10,20 @@
 |  |
 | ------- |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/satyajitlangote/LeetCode-Problems/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+## Array
+|  |
+| ------- |
+| [0645-set-mismatch](https://github.com/satyajitlangote/LeetCode-Problems/tree/master/0645-set-mismatch) |
+## Hash Table
+|  |
+| ------- |
+| [0645-set-mismatch](https://github.com/satyajitlangote/LeetCode-Problems/tree/master/0645-set-mismatch) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0645-set-mismatch](https://github.com/satyajitlangote/LeetCode-Problems/tree/master/0645-set-mismatch) |
+## Sorting
+|  |
+| ------- |
+| [0645-set-mismatch](https://github.com/satyajitlangote/LeetCode-Problems/tree/master/0645-set-mismatch) |
 <!---LeetCode Topics End-->
