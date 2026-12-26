@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0319-bulb-switcher](https://github.com/satyajitlangote/LeetCode-Problems/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/satyajitlangote/LeetCode-Problems/tree/master/0672-bulb-switcher-ii) |
+| [1140-stone-game-ii](https://github.com/satyajitlangote/LeetCode-Problems/tree/master/1140-stone-game-ii) |
 ## Brainteaser
 |  |
 | ------- |
@@ -33,9 +34,30 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [1140-stone-game-ii](https://github.com/satyajitlangote/LeetCode-Problems/tree/master/1140-stone-game-ii) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/satyajitlangote/LeetCode-Problems/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 ## Greedy
 |  |
 | ------- |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/satyajitlangote/LeetCode-Problems/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
+## Array
+|  |
+| ------- |
+| [1140-stone-game-ii](https://github.com/satyajitlangote/LeetCode-Problems/tree/master/1140-stone-game-ii) |
+## Minimax
+|  |
+| ------- |
+| [1140-stone-game-ii](https://github.com/satyajitlangote/LeetCode-Problems/tree/master/1140-stone-game-ii) |
+## Prefix Sum
+|  |
+| ------- |
+| [1140-stone-game-ii](https://github.com/satyajitlangote/LeetCode-Problems/tree/master/1140-stone-game-ii) |
+## Game Theory
+|  |
+| ------- |
+| [1140-stone-game-ii](https://github.com/satyajitlangote/LeetCode-Problems/tree/master/1140-stone-game-ii) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [1140-stone-game-ii](https://github.com/satyajitlangote/LeetCode-Problems/tree/master/1140-stone-game-ii) |
 <!---LeetCode Topics End-->
